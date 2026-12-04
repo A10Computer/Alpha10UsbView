@@ -2,14 +2,16 @@
 
 # 🔌 Alpha10 UsbView
 
-**Alle USB-Geräte, die je an Computer hingen – auf einen Blick.**
+**Alle USB-Geräte, die je an diesem PC hingen – auf einen Blick.**
 **Every USB device that was ever connected to this PC – at a glance.**
 
 ![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6?logo=windows&logoColor=white)
 ![.NET](https://img.shields.io/badge/.NET%20Framework-4.8-512BD4)
 ![Version](https://img.shields.io/badge/Version-1.3.1-C8F43C)
 ![Portable](https://img.shields.io/badge/Portable-Single%20EXE-555555)
+![License](https://img.shields.io/badge/Lizenz-Freeware%20privat%20%2F%20Verein%20%2F%20Schule-8A6D00)
 
+![Alpha10 UsbView](docs/screenshot-dunkel.png)
 
 **🇩🇪 [Deutsch](#-deutsch) · 🇬🇧 [English](#-english)**
 
@@ -33,10 +35,10 @@ Alpha10 UsbView zeigt den kompletten USB-Verlauf von Windows: angeschlossene und
 - 📤 **Export** – CSV, HTML, JSON, XML, Text
 - 🌓 **Hell & Dunkel** – Deutsch & Englisch
 
-### Start
+### 🚀 Start
 
 1. `Alpha10UsbView.exe` herunterladen – keine Installation nötig
-2. Starten, Hinweise lesen, Häkchen setzen, **Programm starten**
+2. Starten, Hinweise und Lizenz lesen, Häkchen setzen, **Programm starten**
 3. Zum Löschen/Deaktivieren fragt Windows nach Administratorrechten
 
 **Voraussetzungen:** Windows 10 oder 11 · .NET Framework 4.8 (ab Windows 10 1903 vorhanden)
@@ -47,7 +49,13 @@ Alles bleibt auf dem PC: kein Internet, keine Datenübertragung. Gespeichert wer
 
 ### ⚖️ Haftungsausschluss
 
-Nutzung auf eigene Verantwortung. Gelöschte Einträge lassen sich nicht wiederherstellen; Trennen und Deaktivieren greifen in laufende Geräte ein. Keine Gewähr für Vollständigkeit und Richtigkeit. Ausführlich: Readme.pdf.
+Nutzung auf eigene Verantwortung. Gelöschte Einträge lassen sich nicht wiederherstellen; Trennen und Deaktivieren greifen in laufende Geräte ein. Keine Gewähr für Vollständigkeit und Richtigkeit. Ausführlich: [Readme.pdf](Readme.pdf).
+
+### 📜 Lizenz
+
+**Freeware** – kostenlos für Privatpersonen (private Nutzung), gemeinnützige Vereine und Schulen.
+**Kommerzielle Nutzung ist nicht erlaubt** (Unternehmen, Selbstständige für ihre Arbeit, Firmengeräte) – eine kommerzielle Lizenz kann über [alpha10.de](https://alpha10.de) angefragt werden.
+Die EXE darf **unverändert und kostenlos** weitergegeben werden. Vollständiger Text: [LICENSE.txt](LICENSE.txt) – auch im Programm unter Menü › Lizenz.
 
 ---
 
@@ -72,7 +80,7 @@ Alpha10 UsbView shows the complete Windows USB history: connected and long-disco
 ### 🚀 Getting started
 
 1. Download `Alpha10UsbView.exe` – no installation needed
-2. Run it, read the notes, tick the box, **Start program**
+2. Run it, read the notes and the license, tick the box, **Start program**
 3. Windows asks for administrator rights to delete/disable
 
 **Requirements:** Windows 10 or 11 · .NET Framework 4.8 (included since Windows 10 1903)
@@ -83,7 +91,13 @@ Everything stays on this PC: no internet, no data transfer. Only settings are st
 
 ### ⚖️ Disclaimer
 
-Use at your own risk. Deleted entries cannot be restored; disconnecting and disabling affect running devices. No warranty for completeness or correctness. Details: Readme.pdf in der .zip Datei. 
+Use at your own risk. Deleted entries cannot be restored; disconnecting and disabling affect running devices. No warranty for completeness or correctness. Details: [Readme.pdf](Readme.pdf).
+
+### 📜 License
+
+**Freeware** – free for private individuals (private use), non-profit associations and schools.
+**Commercial use is not permitted** (companies, self-employed persons for their work, business devices) – a commercial license can be requested via [alpha10.de](https://alpha10.de).
+The EXE may be passed on **unchanged and free of charge**. Full text: [LICENSE.txt](LICENSE.txt) – also in the program under menu › License.
 
 ---
 
@@ -91,6 +105,6 @@ Use at your own risk. Deleted entries cannot be restored; disconnecting and disa
 
 ☕ [Spende an Entwickler · Donate to the developer](https://ko-fi.com/alpha10)
 
-Alpha10UsbView · © Alpha10.de · alle Rechte vorbehalten · All rights reserved
+Alpha10UsbView · © Alpha10.de · alle Rechte vorbehalten · All rights reserved · [Lizenz / License](LICENSE.txt)
 
 </div>
